@@ -1,16 +1,29 @@
 <!doctype html>
-<html>
+<html lang="nl">
 <head>
   <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Schoonmaakkalender</title>
-  <style>html,body,iframe{height:100%;margin:0;padding:0;border:0}</style>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa; /* zachte achtergrond voor witruimte */
+      overflow: hidden;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100vh; /* Volledige hoogte van het scherm */
+      display: block;
+    }
+  </style>
 </head>
 <body>
   <iframe 
     src="https://exploitatiemij987456321.base44.app/SchoonmaakKalender"
-    width="100%" 
-    height="100%"
-    allow="geolocation; microphone; camera" 
+    allow="geolocation; microphone; camera"
     sandbox="allow-scripts allow-same-origin allow-forms">
   </iframe>
 </body>
